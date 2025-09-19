@@ -102,9 +102,8 @@ This makes it easy to **spot transactions requiring manual classification**.
 ---
 
 ##  Motivation
-This project was built to streamline **bookkeeping for small businesses**, ensuring Chase transactions are quickly categorized and reviewed before import into accounting tools.  
-
-It reduces manual Excel work and flags ambiguous entries for quick correction.
+This repository serves as a **backup copy** of a personal project.
+It does **not** contain any company confidential or sensitive financial information.
 
 
 
